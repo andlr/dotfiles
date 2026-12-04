@@ -18,6 +18,9 @@
       boot.kernelPackages = pkgs.linuxPackages_latest;
 
       networking.hostName = "al-vb";
+      networking.hosts = {
+        "192.168.50.2" = [ "fw.internal" ];
+      };
 
       system.stateVersion = "26.05";
     };
